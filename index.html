@@ -1,0 +1,80 @@
+<!doctype html><html lang="ru"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; form-action 'none'">
+<link rel="icon" href="data:,"><title>Контур дела • Работа с заявками | Демо для Анастасии</title>
+<style>
+@font-face{font-family:M;src:url(assets/manrope-cyr.woff2);unicode-range:U+0400-052F}
+@font-face{font-family:M;src:url(assets/manrope-lat.woff2)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;--ink:#092f32;--green:#00695e;--lime:#dafa88}
+body{margin:0;color:var(--ink);background:#f5f6ef;font:17px/1.5 M,Arial,sans-serif}
+.demo-for,nav,.logo,.cta,footer,summary{display:flex;align-items:center;gap:12px}
+.demo-for{justify-content:center;background:var(--ink);color:white;font-size:14px;padding:8px 12px;text-align:center}
+img{border-radius:50%}a{color:inherit;text-decoration:none}nav,section,footer{width:min(88%,1360px);margin:auto}
+nav,footer{justify-content:space-between;padding:24px 0;font-size:15px}
+nav{border-bottom:1px solid #163f4026}
+.logo{font-size:23px;letter-spacing:-1px;font-weight:800}
+.logo:before{content:"";width:21px;height:21px;border:6px double currentColor;border-radius:50% 50% 50% 0;transform:rotate(-30deg)}
+nav div{display:flex;gap:3vw}nav div a:hover,footer a:hover{text-decoration:underline}
+.cta,button{display:inline-flex;align-items:center;justify-content:center;background:var(--ink);color:white;border:0;border-radius:40px;padding:18px 28px;font:600 16px M,Arial;cursor:pointer;gap:28px;transition:background .25s}
+.cta:after,button:after{content:"↗";font:22px Arial}nav .cta{padding:10px 20px;font-size:14px}
+.cta:hover,button:hover{background:#087868;color:white}
+section{padding:clamp(64px,8vw,130px) 0}
+.hero{position:relative;display:flex;align-items:center;min-height:clamp(550px,calc(100svh - 155px),850px);padding:48px 0}
+.hero div{position:relative;z-index:1;pointer-events:none}.hero a{pointer-events:auto}
+h1,h2,h3,p{margin:0}h1,h2{font-weight:550;letter-spacing:-.065em;line-height:1.04;font-size:clamp(48px,6.1vw,98px)}
+h1 span{color:var(--green)}p{max-width:45ch;margin:26px 0 34px;color:#425b59;font-size:clamp(17px,1.35vw,22px)}
+.hero p{max-width:min(42vw,490px)}
+svg{position:absolute;width:53%;right:-4%;transform:rotate(var(--turn,0deg));filter:drop-shadow(0 26px 18px #10353222)}
+.dark{background:var(--ink);color:white}.split{display:grid;grid-template-columns:1fr 1fr;gap:6vw}
+h2{font-size:clamp(40px,4.6vw,78px)}.dark p,.dark small{color:#c3dad5}
+details{border-bottom:1px solid #ffffff44;padding:22px 0}summary{cursor:pointer;justify-content:space-between;list-style:none;font-size:clamp(19px,2vw,30px)}
+summary::-webkit-details-marker{display:none}summary:after{content:"+";color:var(--lime)}details[open] summary:after{content:"−"}
+details p{margin:16px 0 0}.row{display:grid;grid-template-columns:1fr 1.4fr auto;gap:4vw;padding:34px 0;border-top:1px solid #bdcbc5;align-items:center}
+.row p{margin:0;font-size:17px}h3{font-size:clamp(23px,2vw,34px);letter-spacing:-.04em}
+.row a{border-bottom:1px solid;padding:10px 0;color:var(--green)}.row a:hover{color:black}
+label{display:block;margin-bottom:20px;font-size:15px}select,input{display:block;width:100%;margin-top:7px;padding:16px;border:1px solid #749691;background:#113c3f;color:white;font:17px M,Arial;border-radius:10px}
+button{background:var(--lime);color:var(--ink)}small,output{display:block;margin-top:18px}output{color:var(--lime)}
+@media(max-width:800px){nav div{display:none}.split,.row{grid-template-columns:1fr}.row a{justify-self:start}.hero{flex-direction:column;align-items:start;min-height:0;padding:38px 0 8px}.hero p{max-width:38ch;margin:19px 0 23px}svg{position:relative;align-self:center;right:auto;width:min(93%,42vh);margin-top:10px}.logo{font-size:18px;gap:7px}.logo:before{width:15px;height:15px}nav{padding:17px 0}nav .cta{font-size:13px;gap:6px;padding:11px 14px}nav .cta:after{display:none}h1{font-size:clamp(35px,10.3vw,68px)}.demo-for{font-size:12px;gap:7px}.demo-for img{width:32px;height:32px}footer{flex-wrap:wrap}form{min-width:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}svg{transform:none}}
+@media(min-width:801px){h1{font-size:min(5.35vw,82px)}svg{width:47%}}
+@media(max-width:800px){h1{font-size:8.6vw}}
+</style>
+<body id="top">
+<div class="demo-for"><img src="assets/zakazchik.jpg" width="40" height="40" alt="">Демо для Анастасии · заказ «Создать сайт»</div>
+<nav><a class="logo" href="#top">Контур дела</a><div><a href="#how">Как работаем</a><a href="#price">Услуги и цены</a><a href="#contact">Контакты</a></div><a class="cta" href="#contact">Оставить заявку</a></nav>
+<main><section class="hero">
+<div><h1>Порядок в заявках<br><span>для вашего бизнеса</span></h1>
+<p>Соберём обращения из почты и мессенджеров в одном месте. Команда увидит, кому ответить и когда перезвонить.</p>
+<a class="cta" href="#contact">Оставить заявку</a></div>
+<svg viewBox="-315 -315 630 630" aria-hidden="true"><defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#dafa88"/><stop offset=".32" stop-color="#62c7a6"/><stop offset=".72" stop-color="#00695e"/><stop offset="1" stop-color="#092f32"/></linearGradient></defs></svg>
+</section>
+<div class="dark" id="how"><section class="split"><div><h2>Где теряются<br>клиенты?</h2><p>Разберём путь одной заявки от первого сообщения до сделки. На каждом этапе определим, кто отвечает за следующий шаг.</p></div>
+<div><details open><summary>Сообщения в разных чатах</summary><p>Сведём каналы в общий список. У каждого обращения появятся источник, статус и ответственный.</p></details>
+<details><summary>Два менеджера пишут одновременно</summary><p>Настроим распределение обращений. Если менеджер занят, коллега увидит историю диалога и сможет подхватить разговор.</p></details>
+<details><summary>Перезвонить обещали и забыли</summary><p>Добавим напоминания. В начале дня менеджер увидит список звонков и договорённости по каждому клиенту.</p></details></div></section></div>
+<section id="price"><h2>Услуги и цены</h2><p>Демонстрационный пример. Услуги и цены условные.</p>
+<article class="row"><h3>Разбор заявок</h3><p>Проверим, как команда отвечает клиентам. Вы получите список узких мест и план изменений.</p><a href="#contact">от 3 000 ₽ ↗</a></article>
+<article class="row"><h3>Настройка системы</h3><p>Соберём рабочее пространство, настроим этапы сделки и покажем команде, как вести клиента.</p><a href="#contact">от 12 000 ₽ ↗</a></article>
+<article class="row"><h3>Сопровождение</h3><p>Проверим первые сделки, поправим правила распределения и ответим на вопросы сотрудников.</p><a href="#contact">от 5 000 ₽/мес. ↗</a></article>
+</section>
+<div class="dark" id="contact"><section class="split"><div><h2>Обсудим вашу<br>задачу?</h2><p>Выберите услугу и укажите, как с вами связаться.</p><h3>Контакты</h3><p>Онлайн · hello@example.com<br><small>Почта для примера. В демо связь отключена.</small></p></div>
+<form autocomplete="off"><label>Что вас интересует<select><option>Помогите выбрать</option><option>Разбор заявок</option><option>Настройка системы</option><option>Сопровождение</option></select></label>
+<label>Ваше имя<input required maxlength="60" pattern=".*\S.*"></label><label>Электронная почта<input type="email" required maxlength="120"></label>
+<button>Оставить заявку</button><small>Демо: используйте вымышленные данные. Форма ничего не сохраняет и не отправляет.</small><output aria-live="polite"></output></form></section></div></main>
+<footer><a class="logo" href="#top">Контур дела</a><a href="#top">Наверх ↑</a></footer>
+<script>
+const art=document.querySelector('svg'),form=document.querySelector('form'),out=document.querySelector('output');
+for(let i=0;i<144;i++){
+ const a=i*2.5,r=a*Math.PI/180,leaf=document.createElementNS(art.namespaceURI,'ellipse');
+ leaf.setAttribute('rx',115);leaf.setAttribute('ry',49);leaf.setAttribute('fill','url(#g)');leaf.setAttribute('stroke','#c7f6bf');leaf.setAttribute('stroke-width','.8');
+ leaf.setAttribute('transform',`rotate(${a-42}) translate(${174+14*Math.sin(3*r)} 0) rotate(${a/2+22})`);art.append(leaf)
+}
+addEventListener('scroll',()=>art.style.setProperty('--turn',Math.min(scrollY/13,60)+'deg'),{passive:true});
+document.querySelectorAll('.row a').forEach((a,i)=>{
+ a.setAttribute('aria-label','Выбрать: '+form.querySelector('select').options[i+1].text+', '+a.textContent);
+ a.onclick=()=>{form.querySelector('select').selectedIndex=i+1;out.textContent=''}
+});
+form.oninput=()=>out.textContent='';
+form.onsubmit=e=>{e.preventDefault();form.reset();out.textContent='Форма заполнена верно. Это демо, данные не отправлены.';out.scrollIntoView({block:'nearest'})}
+</script></body></html>
